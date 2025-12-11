@@ -75,7 +75,7 @@ export default function Dashboard() {
   const currentUserId = roleState?.currentUserId ?? null;
 
   // local UI state
-  const [query, setQuery] = useState("");
+  const [query] = useState("");
   const [statusFilter, setStatusFilter] = useState<"All" | MemberType["status"] | "All">("All");
   const [onlyWithTasks, setOnlyWithTasks] = useState(false);
   const [isSidebarExpanded, setIsSidebarExpanded] = useState(true);
